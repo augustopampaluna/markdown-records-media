@@ -2,7 +2,7 @@
 Run from the repo root.
 
 Single piece:
-  python3 templates/compose.py --format feed --bg assets/backgrounds/bg_glass_floor_4x5_v01.png \
+  python3 templates/compose.py --format feed --bg assets/backgrounds/<fondo_4x5>.png \
       --text "Dark pressure.\nPrecise sound." --out /tmp/out.png [--kicker "Statement"] [--cta "markdownrecords.com"] [--no-signature]
 Several pieces (carousel, 3-story set): a JSON list of the same fields:
   python3 templates/compose.py --spec spec.json
